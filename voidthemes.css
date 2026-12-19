@@ -1,0 +1,492 @@
+root
+{
+	--dark-color: black;
+	--bright-color: white;
+	--obesk-color: #ff00ff;
+	--friend-color: #00ffff;
+	--neutral-color: #ffff00;
+}
+
+@font-face {
+	font-family: "spacemono";
+	src: url('https://corru.observer/fonts/SpaceMono-Regular.woff');
+}
+
+@font-face {
+	font-family: 'barcodetext';
+	src: url('https://corru.observer/fonts/LibreBarcode128Text-Regular.woff2') format('woff2'), url('https://corru.observer/fonts/LibreBarcode128Text-Regular.woff') format('woff');
+	font-weight: normal;
+	font-style: normal;
+	font-display: swap;
+}
+
+/* effigy */
+li[data-author-username="effigy!!! (it/its) - [VOID]"]
+{
+	font-variant-ligatures: none;
+	position: relative;
+	z-index: 10;
+
+	div[class*="message_"]
+	{
+		border: 1px solid;
+		border-color: var(--neutral-color);
+		border-radius: 0 !important;
+		
+		padding: 0 !important;
+		min-height: 0;
+		border-radius: 0;
+		z-index: -2;
+		background: radial-gradient(transparent, black), url('https://corru.observer/img/local/uncosm/ozo/flowerfield.gif') !important;
+		background-repeat: no-repeat !important;
+		background-size: fill;
+		background-attachment: fixed !important;
+		background-color: var(--dark-color);
+
+		&:hover
+		{
+			background: rgba(0, 0, 0, 0.5), url('https://corru.observer/img/local/uncosm/ozo/flowerfield.gif') !important;
+			border-radius: 0;
+		}
+
+		&.groupStart_SY_P2T 
+		{
+			padding-top: 2.5em !important;
+			padding-bottom: 3px !important;
+
+			.messageContent_2i8Bfm 
+			{
+				anchor-name: --name-anchor;
+			}
+		}
+
+		&:not(.groupStart_SY_P2T) .contents_2i8Bfm 
+		{
+			margin-top: 0;
+		}
+	}
+
+	.header_2i8Bfm
+	{
+		position: absolute;
+		left: calc(64px + 1em);
+		top: calc(anchor(--name-anchor top) - 2.1em);
+		overflow: visible !important;
+
+		.username_2i8Bfm 
+		{
+			font-size: 0;
+			font-family: barcodetext;
+			
+			&::before 
+			{
+				content: "EFFIGY";
+				font-size: 2.5rem !important;
+				color: var(--dark-color);
+				text-shadow: 1px 1px 0px var(--neutral-color), -1px -1px 0px var(--neutral-color);
+				font-weight: bold;
+			}
+		}
+
+		.botTag_feVUtO 
+		{
+			display: none;
+		}
+	}
+	.timestampVisibleOnHover_2i8Bfm, .executedCommand_2i8Bfm {
+		display: none;
+	}
+
+	a {
+		color: yellow;
+	}
+
+	code.inline {
+		background: url('https://corru.observer/img/textures/corrurippletran.gif'), white;
+		border: 1px solid var(--neutral-color);
+		border-radius: 0;
+		color: black;
+		font-family: inherit;
+		font-size: 100% !important;
+	}
+
+	u {
+		display: inline-block;
+		text-decoration: none !important;
+		border-bottom: 1px dashed white;
+		cursor: alias;
+		padding-bottom: 2px;
+		margin-bottom: -2px;
+
+		a {
+			cursor: alias;
+			&:hover {
+				text-decoration: none !important;
+			}
+			color: inherit;
+		}
+	}
+
+	small {
+		margin-top: 0.5em;
+		background: black;
+		border: 1px dashed white;
+		padding: 0.1em 0.5em;
+		width: fit-content;
+
+		span:not(a > span) {
+			color: white;
+			font-size: 90%;
+		}
+	}
+
+	.channelMention {
+		position: relative;
+		z-index: 1;
+		background: url('https://corru.observer/img/textures/cneural.gif');
+		filter: drop-shadow(-3px -1px 0px #ff00ff) drop-shadow(5px 5px 0px #00ffff);
+		color: white;
+
+		&::before {
+			content: "";
+			position: absolute;
+			inset: 0;
+			z-index: -1;
+			border-radius: 5px;
+			background: url('https://corru.observer/img/textures/corrurippletran.gif'), url('https://corru.observer/img/textures/badstatic.gif');
+		}
+
+		.nowrap_omevcu {
+			display: none;
+		}
+
+		&:has(.icon__RYHZ5[aria-label="No Access"]) {
+			filter: drop-shadow(-3px -1px 0px #ff00ff) drop-shadow(5px 5px 0px #00ffff) grayscale();
+		}
+
+		svg {
+			display: none;
+		}
+
+		.name__RYHZ5::after {
+			content: "/";
+		}
+	}
+
+	.contents_2i8Bfm {
+		position: relative;
+		color: var(--neutral-color);
+		margin: 4.2px;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		padding: 0;
+		border: 0;
+		box-sizing: border-box;
+		font-family: "spacemono";
+
+		&:has(.avatar_2i8Bfm) .messageContent_2i8Bfm:before {
+			content: "";
+			display: block;
+			font-size: 14px;
+			position: absolute;
+			top: 50%;
+			translate: 0 -50%;
+			left: -20px;
+			height: 0.25em;
+			width: 32px;
+			border: 4px double var(--neutral-color);
+			background: transparent;
+			z-index: -1;
+		}
+
+		.avatar_2i8Bfm {
+			position: relative;
+			justify-content: center;
+			align-items: center;
+			border: 3px double;
+			margin: 0;
+			box-sizing: border-box;
+			width: 64px;
+			height: 64px;
+			border-radius: 100% !important;
+			inset-inline-start: unset;
+			background: url('https://corru.observer/img/textures/corruripplegrayscale.gif'), white;
+		}
+
+		.messageContent_2i8Bfm 
+		{
+			text-shadow: 1px 1px 0px var(--neutral-color);
+			color: var(--dark-color);
+			flex-basis: 70%;
+			flex-grow: 1;
+			display: block;
+			border: 1px solid var(--neutral-color);
+			padding: 0.6em;
+			margin: 0.2em;
+			margin-left: 0.6em;
+			background: url('https://corru.observer/img/textures/spotgradientinversewhite.gif'), url('https://corru.observer/img/local/uncosm/ozo/ozospiral_text.png'), var(--bright-color);
+			background-position: left center;
+			font-family: inherit;
+			overflow: visible;
+		}
+
+		.timestamp_2i8Bfm:has(.edited_2i8Bfm) {
+			display: inline;
+			.edited_2i8Bfm {
+				font-size: 0;
+				margin-bottom: 0;
+
+				&::before {
+					content: "\a::MESSAGE ALTERED";
+					color: white;
+					font-size: 0.75rem;
+				}
+			}
+		}
+	}
+
+	.imageWrapper {
+		border-radius: 0;
+		border: 1px dashed yellow;
+	}
+
+	.container_YUQhib {
+		border-radius: 0;
+		margin-left: 0.6em;
+	}
+
+	.embedFull_XyW1ZT {
+		border-radius: 0;
+		border: 1px dashed white !important;
+		background: black;
+		color: white;
+		font-family: "spacemono",monospace;
+		.embedAuthor_XyW1ZT {
+			font-family: inherit;
+			&:has(.embedAuthorIcon_XyW1ZT[src*="cdn.discordapp.com/avatars"]){
+				.embedAuthorName_XyW1ZT::before {
+					content: "::REPLY::'";
+				}
+
+				.embedAuthorName_XyW1ZT::after {
+					content: "'  ";
+					margin-left: -2.3ch;
+					background: black;
+				}
+
+				.embedAuthorIcon_XyW1ZT {
+					display: none;
+				}
+			}
+
+			.embedAuthorName_XyW1ZT {
+				color: white;
+				font-family: inherit;
+			}
+		}
+
+		.anchor_R6ReNl {
+			color: yellow !important;
+
+			&[title^="Reply"] {
+				font-size: 0;
+				&::before {
+					content: "::CONTENT::";
+					font-size: 0.875rem;
+				}
+			}
+		}
+
+		span:not(a>span) {
+			color: white;
+			font-family: inherit;
+		}
+	}
+
+	.visualMediaItemContainer_idVBIj, .visualMediaItemContainer_idVBIj * {
+		border-radius: 0;
+		overflow: visible;
+	}
+}
+
+/* loper */
+li[data-author-username="Interloper (they/it/xe) - [VOID]"]
+{
+	.message_SY_P2T
+	{
+		border-radius: 0px;
+		padding-top: 3px;
+		margin-left: -40px;
+
+		&.mentioned_SY_P2T
+		{
+			background: transparent !important;
+			&::before
+			{
+				background-color: var(--friend-color) !important;
+				width: 5px;
+			}
+		}
+	}
+
+	.channelMention {
+		position: relative;
+		background: url('https://corru.observer/img/textures/cneural.gif');
+		filter: drop-shadow(-3px -1px 0px var(--obesk-color)) drop-shadow(5px 5px 0px var(--friend-color));
+		color: var(--bright-color);
+
+		&::before {
+			content: "";
+			position: absolute;
+			inset: 0;
+			border-radius: 5px;
+			background: url('https://corru.observer/img/textures/corrurippletran.gif'), url('https://corru.observer/img/textures/badstatic.gif');
+		}
+
+		.nowrap_omevcu {
+			display: none;
+		}
+
+		&:has(.icon__RYHZ5[aria-label="No Access"]) {
+			filter: drop-shadow(-3px -1px 0px var(--obesk-color)) drop-shadow(5px 5px 0px var(--friend-color)) grayscale();
+		}
+
+		svg {
+			display: none;
+		}
+
+		.name__RYHZ5::after {
+			content: "/";
+		}
+	}
+
+	.header_2i8Bfm
+	{
+		display: none;
+	}
+
+	.contents_2i8Bfm
+	{
+		z-index: 1;
+		position: relative;
+		color: var(--bright-color);
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		padding: 0;
+		border: 0;
+		font-family: 'barcodetext';
+
+		&:has(.avatar_2i8Bfm) .messageContent_2i8Bfm:before {
+			content: "";
+			display: block;
+			font-size: 14px;
+			position: absolute;
+			top: 50%;
+			translate: 0 -50%;
+			left: -20px;
+			height: 0.25em;
+			width: 32px;
+			border: 4px double var(--bright-color);
+			z-index: -1;
+		}
+
+		time
+		{
+			font-size: 0;
+		}
+
+		.avatar_2i8Bfm
+		{
+			position: relative;
+			justify-content: center;
+			align-items: center;
+			border: 3px double;
+			margin-left: -15px;
+			margin-right: 15px;
+			box-sizing: border-box;
+			width: 64px;
+			height: 64px;
+			border-radius: 100% !important;
+			inset-inline-start: unset;
+			background: url('https://corru.observer/img/textures/corruripplegrayscale.gif'), white;
+		}
+
+		.messageContent_2i8Bfm
+		{
+			line-height: 50px;
+			color: var(--dark-color);
+			flex-basis: 70%;
+			flex-grow: 1;
+			display: block;
+			background: url("https://corru.observer/img/textures/static.gif"), var(--bright-color);
+			border: 4px double var(--dark-color);
+			padding: 0.55em;
+			padding-bottom: 0.4em;
+			padding-top: 0.4em;
+			font-size: 2.5rem;
+			margin: auto;
+			text-transform: uppercase;
+			overflow: visible;
+		}
+	}
+
+	code.inline 
+	{
+		background: url('https://corru.observer/img/textures/corrurippletran.gif'), white !important;
+		border: 1px solid var(--neutral-color);
+		border-radius: 0;
+		color: var(--dark-color);
+		font-family: 'barcodetext' !important;
+		font-size: 100% !important;
+	}
+
+	.embedFull_XyW1ZT {
+		border-radius: 0;
+		border: 1px dashed var(--bright-color) !important;
+		background: var(--dark-color) !important;
+		color: var(--bright-color);
+		font-family: "spacemono",monospace !important;
+		.embedAuthor_XyW1ZT {
+			font-family: inherit;
+			&:has(.embedAuthorIcon_XyW1ZT[src*="cdn.discordapp.com/avatars"]){
+				.embedAuthorName_XyW1ZT::before {
+					content: "::REPLY::'";
+				}
+
+				.embedAuthorName_XyW1ZT::after {
+					content: "'  ";
+					margin-left: -2.3ch;
+					background: var(--dark-color);
+				}
+
+				.embedAuthorIcon_XyW1ZT {
+					display: none;
+				}
+			}
+
+			.embedAuthorName_XyW1ZT {
+				color: var(--bright-color);
+				font-family: inherit;
+			}
+		}
+
+		.anchor_R6ReNl {
+			color: var(--friend-color) !important;
+
+			&[title^="Reply"] {
+				font-size: 0;
+				&::before {
+					content: "::CONTENT::";
+					font-size: 0.875rem;
+				}
+			}
+		}
+
+		span:not(a>span) {
+			color: var(--bright-color);
+			font-family: "spacemono";
+		}
+	}
+}
