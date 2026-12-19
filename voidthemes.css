@@ -448,6 +448,7 @@ li[data-author-username="Interloper (they/it/xe) - [VOID]"]
 		background: var(--dark-color) !important;
 		color: var(--bright-color);
 		font-family: "spacemono",monospace !important;
+
 		.embedAuthor_XyW1ZT {
 			font-family: inherit;
 			&:has(.embedAuthorIcon_XyW1ZT[src*="cdn.discordapp.com/avatars"]){
@@ -470,6 +471,11 @@ li[data-author-username="Interloper (they/it/xe) - [VOID]"]
 				color: var(--bright-color);
 				font-family: inherit;
 			}
+		}
+
+		code.inline
+		{
+			font-family: "spacemono" !important;
 		}
 
 		.anchor_R6ReNl {
