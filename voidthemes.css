@@ -13,11 +13,12 @@ root
 }
 
 @font-face {
-	font-family: 'barcodetext';
+	font-family: 'evilbarcode';
 	src: url('https://corru.observer/fonts/LibreBarcode128Text-Regular.woff2') format('woff2'), url('https://corru.observer/fonts/LibreBarcode128Text-Regular.woff') format('woff');
 	font-weight: normal;
 	font-style: normal;
 	font-display: swap;
+	unicode-range: U+0-19, U+21-10FFFF;
 }
 
 /* effigy */
@@ -76,7 +77,7 @@ li[data-author-username="effigy!!! (it/its) - [VOID]"]
 		.username_2i8Bfm 
 		{
 			font-size: 0;
-			font-family: barcodetext;
+			font-family: 'evilbarcode';
 			
 			&::before 
 			{
@@ -376,7 +377,7 @@ li[data-author-username="Interloper (they/it/xe) - [VOID]"], li[data-author-user
 		align-items: center;
 		padding: 0;
 		border: 0;
-		font-family: 'barcodetext';
+		font-family: 'evilbarcode';
 
 		&:has(.avatar_2i8Bfm) .messageContent_2i8Bfm:before {
 			content: "";
@@ -415,7 +416,7 @@ li[data-author-username="Interloper (they/it/xe) - [VOID]"], li[data-author-user
 
 		.messageContent_2i8Bfm
 		{
-			line-height: 50px;
+			line-height: 1.2;
 			color: var(--dark-color);
 			flex-basis: 70%;
 			flex-grow: 1;
@@ -423,22 +424,35 @@ li[data-author-username="Interloper (they/it/xe) - [VOID]"], li[data-author-user
 			background: url("https://corru.observer/img/textures/static.gif"), var(--bright-color);
 			border: 4px double var(--dark-color);
 			padding: 0.55em;
-			padding-bottom: 0.4em;
-			padding-top: 0.4em;
+			padding-top: 0.15em;
 			font-size: 2.5rem;
 			margin: auto;
 			text-transform: uppercase;
 			overflow: visible;
+
+			/* experiment */
+			text-align: center;
+		}
+	}
+
+	span.obscured
+	{
+		color: var(--friend-color);
+		background: url('https://corru.observer/img/textures/corruripple.gif'), var(--dark-color);
+
+		&.hidden_0_7_Rr
+		{
+			background: var(--dark-color);
 		}
 	}
 
 	code.inline 
 	{
-		background: url('https://corru.observer/img/textures/corrurippletran.gif'), white !important;
+		background: url('https://corru.observer/img/textures/corrurippletran.gif'), var(--bright-color) !important;
 		border: 1px solid var(--neutral-color);
 		border-radius: 0;
 		color: var(--dark-color);
-		font-family: 'barcodetext' !important;
+		font-family: 'evilbarcode' !important;
 		font-size: 100% !important;
 	}
 
@@ -453,7 +467,7 @@ li[data-author-username="Interloper (they/it/xe) - [VOID]"], li[data-author-user
 			font-family: inherit;
 			&:has(.embedAuthorIcon_XyW1ZT[src*="cdn.discordapp.com/avatars"]){
 				.embedAuthorName_XyW1ZT::before {
-					content: "::REPLY::'";
+					content: "::REPLY::' ";
 				}
 
 				.embedAuthorName_XyW1ZT::after {
